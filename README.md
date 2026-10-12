@@ -65,11 +65,3 @@ It started as a team project at Informatorio and I rebuilt it on my own: server-
 I'm open to backend and software development opportunities, as well as selected work involving internal tools, integrations, and automation.
 
 [LinkedIn](https://www.linkedin.com/in/danielmarioacevedo/) · [Email](mailto:danielacevedo.dev@gmail.com)
-
-```text
-```
-
-### Topics
-
-```text
-aspnet-core, csharp, dotnet, entity-framework-core, react, typescript, vite, ecommerce
