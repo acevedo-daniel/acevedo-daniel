@@ -4,9 +4,9 @@
 
 University Technician in Programming · Information Systems Engineering student (UTN FRRe)
 
-I build web systems, APIs, and workflow automations around how people actually work: understanding what repeats every day, where mistakes happen, and which rules belong in the server and the database.
+Since late 2025 I've built independent software for small businesses: WhatsApp automations, internal admin tools, and an Excel-to-dashboard workflow. In 2026 I also tutored university students in Databases (SQL), Algorithms, and Programming at UTN FRRe.
 
-Since late 2025 I've built WhatsApp automations, internal tools, and Excel-to-dashboard data workflows independently, while spending 2026 tutoring university students in Databases (SQL), Algorithms, and Programming at UTN FRRe. I work mainly with **TypeScript, Node.js, and PostgreSQL**, focusing on business rules, automated tests, and server-side security.
+My core stack is **TypeScript, Node.js, and PostgreSQL**. Before picking tools, I look at the actual process: what gets repeated every day, where errors slip in, and which rules belong in the server and the database.
 
 ## Selected work
 
@@ -49,6 +49,10 @@ Hour balances derive from an append-only movement ledger so corrections never re
 **TypeScript · Next.js · PostgreSQL · Drizzle · Better Auth · Vitest · Playwright · Testcontainers**
 
 [Repository](https://github.com/SGTA-UTN-FRRe/sgta)
+
+## Tooling & workflows
+
+- **[Engineering Playbook](https://github.com/acevedo-daniel/engineering-playbook):** Reusable Agent Skills for planning, testing, CI setup, and Git delivery with coding agents, backed by Bash/PowerShell installers, Linux/Windows CI, and an offline Python skill-evaluation runner.
 
 ## Beyond code
 
