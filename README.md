@@ -1,42 +1,30 @@
 # Daniel Acevedo
 
-**Backend Developer**
+**Software Developer · Backend & Web Systems**
 
-University Technician in Programming · Information Systems Engineering student
+University Technician in Programming · Information Systems Engineering student (UTN FRRe)
 
-I like building software around real workflows: understanding how something works, finding the parts that create friction, and turning them into systems that are easier to use and maintain.
+I build web systems, APIs, and workflow automations around how people actually work: understanding what repeats every day, where mistakes happen, and which rules belong in the server and the database.
 
-Since late 2025 I've been doing that for small businesses and professionals as an independent developer: WhatsApp automations, internal tools, and data workflows that replace work done by hand.
-
-I work mostly with **TypeScript, Node.js, and PostgreSQL**, and I care about the parts that don't show: business rules, tests, and code other people can maintain.
+Since late 2025 I've built WhatsApp automations, internal tools, and Excel-to-dashboard data workflows independently, while spending 2026 tutoring university students in Databases (SQL), Algorithms, and Programming at UTN FRRe. I work mainly with **TypeScript, Node.js, and PostgreSQL**, focusing on business rules, automated tests, and server-side security.
 
 ## Selected work
 
 ### [ParkCore](https://github.com/acevedo-daniel/parkcore)
 
-A parking operations system for independent parking owners, built around check-ins, active stays, capacity, and checkout.
+A finished parking operations demo for independent owners, built around check-ins, active stays, live occupancy, and checkout.
 
-Simultaneous check-ins can't push a parking over capacity or activate the same vehicle twice, checkout uses the rate captured at entry, and the React client is generated from the API's OpenAPI contract with a CI drift check.
+Serializable transactions and PostgreSQL constraints prevent simultaneous check-ins from exceeding capacity or duplicating an active vehicle, checkout preserves the rate captured on entry, every API route is rate-limited, and the React client is generated from the OpenAPI contract with a CI drift check.
 
-**TypeScript · Node.js · Express · PostgreSQL · Prisma · React · OpenAPI · Playwright**
+**TypeScript · Node.js · Express · PostgreSQL · Prisma · OpenAPI · React · Playwright**
 
 [Live demo](https://parkcore-app.vercel.app/) · [Repository](https://github.com/acevedo-daniel/parkcore)
 
-### [SGTA](https://github.com/SGTA-UTN-FRRe/sgta)
-
-A management system for the Tutorías area at UTN FRRe: tutors, schedules, hour balances, consultations, and reports, with a read-only view for each tutor.
-
-A community project I build with classmates to donate to the program. Hour balances are calculated from a ledger of movements, so corrections never rewrite history, and Google Sheets imports go through a review step before reaching the permanent records. Still in development.
-
-**TypeScript · Next.js · PostgreSQL · Drizzle · Better Auth · Vitest · Playwright · Testcontainers**
-
-[Repository](https://github.com/SGTA-UTN-FRRe/sgta)
-
 ### [DMS](https://github.com/acevedo-daniel/dms-demo)
 
-A dental practice operations demo built around appointments, patient records, treatment context, and the day-to-day coordination of a small practice.
+A finished dental practice workspace demo covering appointments, patient records, treatment context, and daily coordination using fictional data.
 
-Overlapping appointments on the same chair are rejected on the server, a fixed clock and seed keep tests and screenshots reproducible, and Playwright runs WCAG 2.1 AA accessibility checks.
+Overlapping appointments on the same chair are rejected in PostgreSQL, server-provisioned demo sessions run on a fixed clock and deterministic seed, and Playwright tests run against a production server with automated WCAG 2.1 AA accessibility checks across every primary route.
 
 **TypeScript · Next.js · PostgreSQL · Drizzle · Better Auth · Vitest · Playwright**
 
@@ -44,24 +32,39 @@ Overlapping appointments on the same chair are rejected on the server, a fixed c
 
 ### [Caffeine Lane](https://github.com/acevedo-daniel/caffeine-lane)
 
-An editorial web application for cafe racer builds, workshop guides, reviews, and reader discussions.
+A finished editorial web app (v1.1.0) for cafe racer motorcycle builds with technical spec sheets, workshop guides, reviews, and reader discussions.
 
-It started as a team project at Informatorio and I rebuilt it on my own: server-rendered Django instead of a SPA, PostgreSQL full-text search ranked by relevance, and comments validated before they're saved, with moderators able to hide them.
+Started as a team final project at Informatorio and rebuilt independently: server-rendered Django instead of a SPA, weighted PostgreSQL full-text search, moderated comments, rate-limited public forms, and an enforced Content Security Policy with per-request nonces.
 
 **Python · Django · PostgreSQL · Tailwind CSS · Pytest · Playwright**
 
 [Live demo](https://caffeine-lane.vercel.app/) · [Repository](https://github.com/acevedo-daniel/caffeine-lane)
 
+### [SGTA](https://github.com/SGTA-UTN-FRRe/sgta)
+
+A community management workspace built with classmates for the Tutorías area at UTN FRRe: tutors, schedules, hour balances, consultations, and reports, with a read-only view for each tutor.
+
+Hour balances derive from an append-only movement ledger so corrections never rewrite history, Google Sheets imports pass through a review area before reaching permanent tables, and PostgreSQL integration tests run on Testcontainers. Currently paused while scoping a focused first release.
+
+**TypeScript · Next.js · PostgreSQL · Drizzle · Better Auth · Vitest · Playwright · Testcontainers**
+
+[Repository](https://github.com/SGTA-UTN-FRRe/sgta)
+
+## Beyond code
+
+- **University Tutor (UTN FRRe, 2026):** 1-on-1 consultations, ongoing follow-ups, study plans, and practice exams in Databases (SQL), Algorithms, and Programming.
+- **HackLab 2026 CTF (GISSIC, UTN):** 18th out of 168 teams from Argentina and Mexico (14 challenges solved in 32 hours) and first team to solve FabiFiber.
+
 ## Working with
 
-**Core:** TypeScript · Node.js · PostgreSQL · Express
+**Core:** TypeScript · Node.js · PostgreSQL · SQL · Express · OpenAPI · Zod
 
-**Also:** Python · Django · Next.js · React
+**Also:** Next.js · React · Redis · Python · Django · WhatsApp Business Cloud API
 
-**Engineering:** OpenAPI · Prisma · Drizzle · Vitest · Playwright · Docker · GitHub Actions
+**Engineering:** Prisma · Drizzle · Vitest · Playwright · Testcontainers · Docker · GitHub Actions · Vercel
 
 ## Contact
 
-I'm open to backend and software development opportunities, as well as selected work involving internal tools, integrations, and automation.
+Open to Software Developer, Backend, and backend-focused Full-Stack roles in teams that care about business rules, tests, and maintainable server-side code.
 
 [LinkedIn](https://www.linkedin.com/in/danielmarioacevedo/) · [Email](mailto:danielacevedo.dev@gmail.com)
