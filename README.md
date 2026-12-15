@@ -10,7 +10,7 @@ My core stack is **TypeScript, Node.js, and PostgreSQL**. Before picking tools, 
 
 ## Selected work
 
-### [ParkCore](https://github.com/acevedo-daniel/parkcore)
+### [parkcore](https://github.com/acevedo-daniel/parkcore)
 
 A finished parking operations demo for independent owners, built around check-ins, active stays, live occupancy, and checkout.
 
@@ -20,7 +20,7 @@ Serializable transactions and PostgreSQL constraints prevent simultaneous check-
 
 [Live demo](https://parkcore-app.vercel.app/) · [Repository](https://github.com/acevedo-daniel/parkcore)
 
-### [DMS](https://github.com/acevedo-daniel/dms-demo)
+### [dms-demo](https://github.com/acevedo-daniel/dms-demo)
 
 A finished dental practice workspace demo covering appointments, patient records, treatment context, and daily coordination using fictional data.
 
@@ -30,7 +30,7 @@ Overlapping appointments on the same chair are rejected in PostgreSQL, server-pr
 
 [Live demo](https://dms-showcase.vercel.app/) · [Repository](https://github.com/acevedo-daniel/dms-demo)
 
-### [Caffeine Lane](https://github.com/acevedo-daniel/caffeine-lane)
+### [caffeine-lane](https://github.com/acevedo-daniel/caffeine-lane)
 
 A finished editorial web app (v1.1.0) for cafe racer motorcycle builds with technical spec sheets, workshop guides, reviews, and reader discussions.
 
@@ -40,19 +40,13 @@ Started as a team final project at Informatorio and rebuilt independently: serve
 
 [Live demo](https://caffeine-lane.vercel.app/) · [Repository](https://github.com/acevedo-daniel/caffeine-lane)
 
-### [SGTA](https://github.com/SGTA-UTN-FRRe/sgta)
+## Working on
 
-A community management workspace built with classmates for the Tutorías area at UTN FRRe: tutors, schedules, hour balances, consultations, and reports, with a read-only view for each tutor.
-
-Hour balances derive from an append-only movement ledger so corrections never rewrite history, Google Sheets imports pass through a review area before reaching permanent tables, and PostgreSQL integration tests run on Testcontainers. Currently paused while scoping a focused first release.
-
-**TypeScript · Next.js · PostgreSQL · Drizzle · Better Auth · Vitest · Playwright · Testcontainers**
-
-[Repository](https://github.com/SGTA-UTN-FRRe/sgta)
+- **[sgta](https://github.com/SGTA-UTN-FRRe/sgta):** Community management workspace built with classmates for the Tutorías area at UTN FRRe. Hour balances derive from an append-only movement ledger so corrections never rewrite history, Google Sheets imports pass through a review area before reaching permanent tables, and PostgreSQL integration tests run on Testcontainers. Actively working toward a focused first release. **TypeScript · Next.js · PostgreSQL · Drizzle · Better Auth · Playwright**
 
 ## Tooling & workflows
 
-- **[Engineering Playbook](https://github.com/acevedo-daniel/engineering-playbook):** Reusable Agent Skills for planning, testing, CI setup, and Git delivery with coding agents, backed by Bash/PowerShell installers, Linux/Windows CI, and an offline Python skill-evaluation runner.
+- **[engineering-playbook](https://github.com/acevedo-daniel/engineering-playbook):** Reusable Agent Skills for planning, testing, CI setup, and Git delivery with coding agents, backed by Bash/PowerShell installers, Linux/Windows CI, and an offline Python skill-evaluation runner.
 
 ## Beyond code
 
