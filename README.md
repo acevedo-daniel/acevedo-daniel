@@ -47,6 +47,7 @@ Started as a team final project at Informatorio and rebuilt independently: serve
 ## Tooling & workflows
 
 - **[engineering-playbook](https://github.com/acevedo-daniel/engineering-playbook):** Reusable Agent Skills for planning, testing, CI setup, and Git delivery with coding agents, backed by Bash/PowerShell installers, Linux/Windows CI, and an offline Python skill-evaluation runner.
+- **[study-workbench](https://github.com/acevedo-daniel/study-workbench):** Modular templates, domain profiles, and platform adapters for building AI study workspaces in ChatGPT Projects and Google NotebookLM from a subject's real sources. A zero-dependency Python validator in CI checks internal links and enforces the 6,200-character base budget so generated instructions stay within ChatGPT's 8,000-character limit.
 
 ## Beyond code
 
