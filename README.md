@@ -51,7 +51,7 @@ Started as a team final project at Informatorio and rebuilt independently: serve
 
 ## Beyond code
 
-- **University Tutor (UTN FRRe, 2026):** 1-on-1 consultations, ongoing follow-ups, study plans, and practice exams in Databases (SQL), Algorithms, and Programming.
+- **Academic Tutor (UTN FRRe, 2026):** 1-on-1 consultations, ongoing follow-ups, study plans, and practice exams in Databases (SQL), Algorithms, and Programming.
 - **HackLab 2026 CTF (GISSIC, UTN):** 18th out of 168 teams from Argentina and Mexico (14 challenges solved in 32 hours) and first team to solve FabiFiber.
 
 ## Working with
