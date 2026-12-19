@@ -2,7 +2,7 @@
 
 **Software Developer · Backend & Web Systems**
 
-Since late 2025, I’ve built WhatsApp automations and internal tools for small businesses as an independent developer. In 2026, I also tutored students in Databases (SQL), Algorithms, and Programming at UTN FRRe.
+Since late 2025, I’ve built WhatsApp automations and internal tools for small businesses as an independent developer. I also tutor students in Databases (SQL), Algorithms, and Programming at UTN FRRe.
 
 I hold a University Technician in Programming degree and study Information Systems Engineering at UTN FRRe.
 
@@ -57,7 +57,7 @@ Tutor hour balances come from a ledger. Each correction adds an entry, keeping t
 
 ## Beyond code
 
-- **Academic Tutor (UTN FRRe, 2026)** · I met with students one-on-one, online and in person, to work through SQL queries and programming exercises.
+- **Academic Tutor (UTN FRRe, 2026 - Present)** · I meet with students one-on-one, online and in person, to work through SQL queries and programming exercises.
 - **[HackLab 2026 CTF](https://gissic.frc.utn.edu.ar/hacklab-utn2026/)** · Our two-person team earned a special mention and placed 18th out of 168 teams. We solved 14 challenges in 32 hours and were the first to solve FabiFiber.
 
 ## Working with
